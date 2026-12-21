@@ -64,6 +64,26 @@ button {
   color: var(--rose);
 }
 
+.back-link {
+  display: inline-flex;
+  min-height: 36px;
+  align-items: center;
+  gap: 8px;
+  padding: 0 12px;
+  border: 1px solid #d9c8c8;
+  border-radius: 3px;
+  color: #715966;
+  font-size: 11px;
+  font-weight: 600;
+  transition: color 180ms ease, border-color 180ms ease, background 180ms ease;
+}
+
+.back-link:hover {
+  border-color: var(--rose);
+  background: #fffaf6;
+  color: var(--plum);
+}
+
 .primary-nav {
   display: flex;
   gap: clamp(26px, 4vw, 58px);
@@ -904,6 +924,15 @@ h1 em,
     font-size: 33px;
   }
 
+  .back-link {
+    min-height: 34px;
+    gap: 5px;
+    margin-left: auto;
+    padding: 0 8px;
+    font-size: 10px;
+    white-space: nowrap;
+  }
+
   .menu-toggle {
     display: flex;
     width: 38px;
@@ -912,7 +941,7 @@ h1 em,
     align-items: center;
     justify-content: center;
     gap: 5px;
-    margin-left: auto;
+    margin-left: 5px;
     border: 0;
     background: transparent;
     cursor: pointer;
