@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6eee9">
+  <meta name="description" content="Meet ISSY: feel-good color, made for your everyday kind of beautiful.">
+  <title>ISSY Beauty — Color, made personal</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600;1,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="page-shell">
+    <header class="site-header">
+      <a class="wordmark" href="#home" aria-label="ISSY Beauty home">issy<span>.</span></a>
+      <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-nav">
+        <span></span><span></span>
+      </button>
+      <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
+        <a href="#edit">The edit</a>
+        <a href="#story">Our story</a>
+        <a href="#newsletter">Beauty notes</a>
+      </nav>
+      <button class="bag-button" type="button" aria-label="Beauty bag, 0 items">
+        Bag <span class="bag-count" aria-live="polite">0</span>
+      </button>
+    </header>
+
+    <main>
+      <section class="hero-banner" id="home" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-dot"></span> A little color goes a long way</p>
+          <h1 id="hero-title">Make room<br>for <em>your</em> kind<br>of beautiful.</h1>
+          <p class="hero-description">Easy color. Good mood. All you.<br>Meet your new everyday favorites from ISSY.</p>
+          <a class="button button-light" href="#edit">Find your feel <span aria-hidden="true">↗</span></a>
+          <p class="hero-note">Made for real life, and every version of you.</p>
+        </div>
+
+        <div class="hero-art" aria-label="Illustration of ISSY makeup essentials">
+          <div class="art-sun"></div>
+          <div class="art-orbit orbit-one"></div>
+          <div class="art-orbit orbit-two"></div>
+          <span class="art-stamp">COLOR<br>YOUR<br>WORLD</span>
+          <div class="compact compact-back">
+            <div class="compact-pan"><span>ISSY</span></div>
+          </div>
+          <div class="compact compact-front">
+            <div class="compact-mirror"></div>
+            <div class="compact-powder"></div>
+          </div>
+          <div class="lipstick">
+            <div class="lipstick-bullet"></div>
+            <div class="lipstick-neck"></div>
+            <div class="lipstick-case"><span>ISSY</span></div>
+            <div class="lipstick-base"></div>
+          </div>
+          <div class="mascara">
+            <div class="mascara-cap"></div>
+            <div class="mascara-wand"></div>
+            <div class="mascara-body"><span>lash muse</span></div>
+          </div>
+          <div class="art-caption"><span>01 / 03</span><span>THE EVERYDAY EDIT</span></div>
+        </div>
+
+        <div class="banner-bottom">
+          <span>Beauty, on your terms</span>
+          <span class="banner-bottom-center">ISSY BEAUTY · EST. FOR EVERY DAY</span>
+          <a href="#edit">Scroll to explore <span aria-hidden="true">↓</span></a>
+        </div>
+        <div class="falling-decor" aria-hidden="true"></div>
+      </section>
+
+      <section class="edit-section" id="edit" aria-labelledby="edit-title">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow eyebrow-dark">Your everyday, elevated</p>
+            <h2 id="edit-title">The feel-good <em>edit</em></h2>
+          </div>
+          <p>Little rituals. Big main-character energy.<br>Pick a favorite, then make it yours.</p>
+        </div>
+        <div class="product-grid">
+          <article class="product-card product-card-rose">
+            <div class="product-visual blush-visual" aria-hidden="true">
+              <span class="product-orb"></span><span class="product-compact"><i>ISSY</i></span>
+            </div>
+            <div class="product-info">
+              <div><p class="product-type">CHEEK COLOR</p><h3>Cloud blush</h3></div>
+              <button class="add-button" type="button" data-product="Cloud blush" aria-label="Add Cloud blush to your beauty bag">+</button>
+            </div>
+          </article>
+          <article class="product-card product-card-lilac">
+            <div class="product-visual lip-visual" aria-hidden="true">
+              <span class="product-orb"></span><span class="product-lipstick"><i>ISSY</i></span>
+            </div>
+            <div class="product-info">
+              <div><p class="product-type">LIP COLOR</p><h3>Soft focus tint</h3></div>
+              <button class="add-button" type="button" data-product="Soft focus tint" aria-label="Add Soft focus tint to your beauty bag">+</button>
+            </div>
+          </article>
+          <article class="product-card product-card-peach">
+            <div class="product-visual lash-visual" aria-hidden="true">
+              <span class="product-orb"></span><span class="product-mascara"><i>ISSY</i></span>
+            </div>
+            <div class="product-info">
+              <div><p class="product-type">EYE ESSENTIAL</p><h3>Lash muse</h3></div>
+              <button class="add-button" type="button" data-product="Lash muse" aria-label="Add Lash muse to your beauty bag">+</button>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="story-strip" id="story">
+        <p class="eyebrow">ISSY is for you</p>
+        <h2>Not a new you.<br><em>Just more you.</em></h2>
+        <a class="text-link" href="#newsletter">A note from ISSY <span aria-hidden="true">↗</span></a>
+      </section>
+    </main>
+
+    <footer class="site-footer" id="newsletter">
+      <a class="wordmark" href="#home">issy<span>.</span></a>
+      <p>Color, made personal.</p>
+      <p>© <span id="year"></span> ISSY Beauty</p>
+    </footer>
+    <div class="toast" role="status" aria-live="polite"></div>
+  </div>
+</body>
+</html>
