@@ -58,7 +58,7 @@ body::before {
 .web-banner {
   display: block;
   width: 100%;
-  aspect-ratio: 1.235 / 1;
+  aspect-ratio: 1.2 / 1;
   color: inherit;
   text-decoration: none;
   filter: drop-shadow(0 26px 34px rgba(100, 54, 68, .18));
@@ -72,87 +72,231 @@ body::before {
 
 .banner-art {
   position: relative;
-  display: grid;
   width: 100%;
   height: 100%;
   overflow: hidden;
-  border: clamp(8px, 1.5vw, 15px) solid #251c20;
-  background: linear-gradient(145deg, #fff9f3, #f7e8e8 55%, #f1d8d8);
+  border: clamp(6px, .9vw, 10px) solid #251c20;
+  background: #f9f1e7;
   isolation: isolate;
 }
 
-.finished-banner {
+.banner-layer {
+  position: absolute;
   display: block;
+  opacity: 0;
+}
+
+.layer-background,
+.layer-decor {
+  inset: 0;
   width: 100%;
   height: 100%;
-  object-fit: contain;
+  opacity: 1;
+  animation: none;
 }
 
-.banner-placeholder {
-  display: grid;
+.layer-background {
+  z-index: 0;
+}
+
+.layer-decor {
+  z-index: 1;
+}
+
+.layer-issy,
+.layer-beauty,
+.layer-tagline,
+.layer-subtext {
+  object-fit: fill;
+}
+
+.layer-issy {
+  top: 4.33%;
+  left: 26.94%;
+  width: 24.44%;
+  height: 9.33%;
+  animation: reveal-issy 12s linear infinite;
+}
+
+.layer-beauty {
+  top: 15.33%;
+  left: 28.33%;
+  width: 19.44%;
+  height: 4.67%;
+  animation: reveal-beauty 12s linear infinite;
+}
+
+.layer-lipstick,
+.layer-compact,
+.layer-tube,
+.layer-headline {
+  object-fit: fill;
+}
+
+.layer-lipstick {
+  top: 42%;
+  left: 65%;
+  width: 10%;
+  height: 36.67%;
+  --start-left: 92.78%;
+  --final-left: 65%;
+  animation: reveal-lipstick 12s linear infinite;
+}
+
+.layer-compact {
+  top: 58.67%;
+  left: 70.56%;
+  width: 17.5%;
+  height: 21%;
+  --start-left: 98.33%;
+  --final-left: 70.56%;
+  animation: reveal-compact 12s linear infinite;
+}
+
+.layer-tube {
+  top: 32%;
+  left: 81.39%;
+  width: 8.61%;
+  height: 46.67%;
+  --start-left: 109.17%;
+  --final-left: 81.39%;
+  animation: reveal-tube 12s linear infinite;
+}
+
+.layer-headline {
+  top: 29.33%;
+  left: 4.44%;
+  width: 61.39%;
+  height: 33.33%;
+  --start-left: -3.89%;
+  --final-left: 4.44%;
+  animation: reveal-headline 12s linear infinite;
+}
+
+.layer-tagline {
+  top: 23.33%;
+  left: 10%;
+  width: 52.5%;
+  height: 3.33%;
+  animation: reveal-tagline 12s linear infinite;
+}
+
+.layer-subtext {
+  top: 67.33%;
+  left: 13.89%;
+  width: 44.72%;
+  height: 9%;
+  animation: reveal-subtext 12s linear infinite;
+}
+
+.layer-shop-button {
+  z-index: 5;
+  top: 74.67%;
+  left: 17.22%;
+  width: 40.83%;
+  height: 25.33%;
+  animation: reveal-shop-button 12s linear infinite;
+  cursor: pointer;
+  transition: filter 180ms ease;
+}
+
+.layer-shop-button:hover {
+  filter: brightness(1.12);
+}
+
+.shop-button-background,
+.shop-button-text {
+  position: absolute;
+  display: block;
+  height: auto;
+}
+
+.shop-button-background {
+  inset: 0;
   width: 100%;
   height: 100%;
-  align-content: center;
-  justify-items: center;
-  padding: 7%;
-  color: var(--mauve);
-  text-align: center;
+  object-fit: fill;
 }
 
-.placeholder-brand {
-  margin-bottom: 3%;
-  font-family: "Playfair Display", Georgia, serif;
-  font-size: clamp(18px, 3.2vw, 34px);
-  font-weight: 700;
-  letter-spacing: .18em;
+.shop-button-text {
+  top: 30.3%;
+  left: 16.3%;
+  width: 74.4%;
+  height: 15.8%;
+  object-fit: fill;
 }
 
-.placeholder-brand span {
-  display: block;
-  margin-top: 4px;
-  font-family: "DM Sans", sans-serif;
-  font-size: .3em;
-  letter-spacing: .35em;
+@keyframes reveal-issy {
+  0% { opacity: 0; }
+  8.33%, 100% { opacity: 1; }
 }
 
-.placeholder-frame {
-  display: grid;
-  width: min(100%, 590px);
-  min-height: 48%;
-  align-content: center;
-  justify-items: center;
-  padding: clamp(18px, 4vw, 38px);
-  border: 1px dashed rgba(107, 63, 74, .5);
-  background: rgba(255, 250, 246, .58);
+@keyframes reveal-beauty {
+  0%, 2.08% { opacity: 0; }
+  10.42%, 100% { opacity: 1; }
 }
 
-.placeholder-icon {
-  width: clamp(32px, 5vw, 48px);
-  margin-bottom: 12px;
-  color: var(--rose-deep);
+@keyframes reveal-lipstick {
+  0%, 4.86% {
+    left: var(--start-left);
+    opacity: 0;
+    animation-timing-function: ease-out;
+  }
+  13.19%, 100% {
+    left: var(--final-left);
+    opacity: 1;
+  }
 }
 
-.placeholder-frame h1 {
-  margin: 0 0 10px;
-  font-family: "Playfair Display", Georgia, serif;
-  font-size: clamp(16px, 3.3vw, 30px);
-  font-weight: 600;
+@keyframes reveal-compact {
+  0%, 9.03% {
+    left: var(--start-left);
+    opacity: 0;
+    animation-timing-function: ease-out;
+  }
+  17.36%, 100% {
+    left: var(--final-left);
+    opacity: 1;
+  }
 }
 
-.placeholder-frame p {
-  max-width: 360px;
-  margin: 0;
-  color: #876872;
-  font-size: clamp(9px, 1.6vw, 13px);
-  line-height: 1.6;
+@keyframes reveal-tube {
+  0%, 13.19% {
+    left: var(--start-left);
+    opacity: 0;
+    animation-timing-function: ease-out;
+  }
+  21.53%, 100% {
+    left: var(--final-left);
+    opacity: 1;
+  }
 }
 
-.placeholder-hint {
-  margin-top: 18px;
-  color: #a56d76;
-  font-size: clamp(7px, 1vw, 9px);
-  font-weight: 700;
-  letter-spacing: .16em;
+@keyframes reveal-headline {
+  0%, 25% {
+    left: var(--start-left);
+    opacity: 0;
+    animation-timing-function: ease-out;
+  }
+  33.33%, 100% {
+    left: var(--final-left);
+    opacity: 1;
+  }
+}
+
+@keyframes reveal-tagline {
+  0%, 32.64% { opacity: 0; }
+  40.97%, 100% { opacity: 1; }
+}
+
+@keyframes reveal-subtext {
+  0%, 36.11% { opacity: 0; }
+  44.44%, 100% { opacity: 1; }
+}
+
+@keyframes reveal-shop-button {
+  0%, 41.67% { opacity: 0; }
+  50%, 100% { opacity: 1; }
 }
 
 .destination-actions {
@@ -349,6 +493,34 @@ body::before {
 }
 
 @media (prefers-reduced-motion: reduce) {
+  .layer-lipstick {
+    --start-left: calc(65% + 1.5%);
+  }
+
+  .layer-compact {
+    --start-left: calc(70.56% + 1.5%);
+  }
+
+  .layer-tube {
+    --start-left: calc(81.39% + 1.5%);
+  }
+
+  .layer-headline {
+    --start-left: calc(4.44% - 1.5%);
+  }
+
+  .layer-issy,
+  .layer-beauty,
+  .layer-lipstick,
+  .layer-compact,
+  .layer-tube,
+  .layer-headline,
+  .layer-tagline,
+  .layer-subtext,
+  .layer-shop-button {
+    animation-duration: 18s;
+  }
+
   .falling-item {
     animation-name: gentle-fall;
     animation-duration: 22s;
@@ -369,6 +541,7 @@ body::before {
   }
 
   .web-banner,
+  .layer-shop-button,
   .destination-button {
     transition: none;
   }
