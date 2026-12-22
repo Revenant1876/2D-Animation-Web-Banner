@@ -47,16 +47,3 @@ Cosmetic shapes and sparkles also drift down the background.
 | style.css | Mock platform design |
 | script.js | Menu, beauty bag and messages |
 | banner-assets/ | Banner image layers |
-
-## Screenshots
-
-### Landing page and banner
-
-<img src="landing-page.jpg" alt="Landing page on a phone" width="300">
-<img src="banner.jpg" alt="Completed animated banner" width="360">
-
-### Mock platform
-
-<img src="platform-hero.jpg" alt="Header and hero section" width="250">
-<img src="platform-products.jpg" alt="Product list" width="250">
-<img src="platform-footer.jpg" alt="Message section and footer" width="250">
