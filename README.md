@@ -7,9 +7,12 @@
 
 ## Student information
 
-- **Name:** [Your name]
-- **Group number:** [Group #]
-- **Section:** [Section]
+- **Name:** Garcia, Aaron Frederick A. 
+            Molit
+            Reyes
+  
+- **Group number:** 4
+- **Section:** DCpET 2-3
 
 ## Animation
 
