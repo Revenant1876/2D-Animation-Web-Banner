@@ -8,8 +8,8 @@
 ## Student information
 
 - **Name:** Garcia, Aaron Frederick A. 
-            Molit
-            Reyes
+            Molit, Angel Mae C. 
+            Reyes, Maria Lalaine C.
   
 - **Group number:** 4
 - **Section:** DCpET 2-3
